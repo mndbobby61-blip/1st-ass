@@ -10,18 +10,32 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="font-inter">
- <header class="navbar">
-    <nav>
-    <div class="logo"> <img src="assets/logo-footer.png" alt="">knowladge value</div>
-     <ul class="menu">
-      <a href="">Features</a>
-      <a href="">How It Works</a>
-      <a href="">Why It's Different</a>
-     </ul>
-     <button class="btn"> Get Early Access</button>
-    </nav>
-  </header>
+    <nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <img src="logo-navbar.png" alt="Knowledge Vault Logo">
+    </div>
 
+    <input type="checkbox" id="nav-check">
+    <div class="nav-btn">
+      <label for="nav-check"><img src="assets/logo-navbar.png" alt="">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#">Features</a></li>
+      <li><a href="#">How It Works</a></li>
+      <li><a href="#">Why It's Different</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a href="#" class="btn-early-access">Get Early Access</a>
+    </div>
+  </div>
+</nav>
 
   <section class="hero">
     <span class="badge">Early Access Now Open</span>
@@ -36,43 +50,52 @@
     </div>
 </section>
 
-<section id="problem">
-        <div class="problem-container">
-          <div class="problem-heading">
-            <h2>Notes Don't Fail, Structure Does.</h2>
-            <p>You're not bad at learning. Your tools just weren't built for how knowledge actually works.</p>
-          </div>
+    <section class="problem-section">
+    <div class="container">
 
-            <div class="problem-card">
-                <div class="icon">
-                    <img src="assets/Vector.png" alt="">
-                </div>
-                <h3>Scattered Notes</h3>
-                <p>Your ideas live in 10 different apps, none of them connected.</p>
-            </div>
-            <div class="problem-card">
-                <div class="icon">
-                    <img src="assets/Bookmarks.png" alt="">
-                </div>
-                <h3>Bookmark Overload</h3>
-                <p>Hundreds of saved links you'll never revisit or remember.</p>
-            </div>
-            <div class="problem-card">
-                <div class="icon red">
-                    <img src="assets/Brain.png" alt="">
-                </div>
-                <h3>No Idea Connections</h3>
-                <p>Insights stay isolated, never building into bigger understanding.</p>
-            </div>
-            <div class="problem-card">
-                <div class="icon red">
-                    <img src="assets/Info.png" alt="">
-                </div>
-                <h3>Forgetting What You Learned</h3>
-                <p>Knowledge fades because there's no system to retain it.</p>
-            </div>
+      <h1 class="title">Notes Don't Fail, Structure Does.</h1>
+      <p class="subtitle">
+        You're not bad at learning. Your tools just weren't built for how knowledge actually works.
+      </p>
+
+      <div class="card-wrapper">
+
+        <div class="card">
+          <div class="icon">
+            <img src="assets/Vector.png" alt="">
+          </div>
+          <h3>Scattered Notes</h3>
+          <p>Your ideas live in 10 different apps, none of them connected.</p>
         </div>
-    </section>
+
+        <div class="card">
+          <div class="icon">
+            <img src="assets/Bookmarks.png" alt="">
+          </div>
+          <h3>Bookmark Overload</h3>
+          <p>Hundreds of saved links you'll never revisit or remember.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">
+            <img src="assets/Brain.png" alt="">
+          </div>
+          <h3>No Idea Connections</h3>
+          <p>Insights stay isolated, never building into bigger understanding.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">
+            <img src="assets/Info.png" alt="">
+          </div>
+          <h3>Forgetting What You Learned</h3>
+          <p>Knowledge fades because there's no system to retain it.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
 
 
     <section class="solution">
@@ -101,25 +124,38 @@
          <p>Free during early access • No credit card needed</p>
      </section>
 
-    <footer>
-        <section class="footer-container">
-            <div class="social">
-                <img src="assets/logo-footer.png" alt="">
+<footer class="footer">
+  <div class="footer-container">
 
-                <div class="logo">
-                    <h2>Social Links</h2>
-                    <a href=""><img src="assets/twitter_5968830.png" alt=""width="20px"height="20px"></a>
-                    <a href=""><img src="assets/linkedin.png" alt=""width="20px"height="20px"></a>
-                    <a href=""><img src="assets/facebook.png" alt=""width="20px"height="20px"></a>
-                </div>
-                <br>
-                <br>
-                <hr>
-            </div>
-            <div><p>© 2026 Knowledge Vault. All rights reserved.</p></div>
+    <div class="footer-top">
+      <!-- Logo -->
+      <div class="logo-area">
+        <span class="logo-icon">💡</span>
+        <div class="logo-text">
+          <h3>KV</h3>
+          <p>Knowledge Vault</p>
+        </div>
+      </div>
 
+      <!-- Social Links -->
+      <div class="social-area">
+        <h4>Social Links</h4>
+        <div class="social-icons">
+          <a href="#">X</a>
+          <a href="#">in</a>
+          <a href="#">f</a>
+        </div>
+      </div>
+    </div>
 
-        </section>
-    </footer>
+    <div class="divider"></div>
+
+    <p class="copyright">
+      © 2026 Personal Knowledge Vault. All rights reserved.
+    </p>
+
+  </div>
+</footer>
+
 </body>
 </html>
